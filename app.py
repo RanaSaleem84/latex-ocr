@@ -197,6 +197,15 @@ with st.sidebar:
         st.session_state.pop("ocr_result", None)
         st.session_state.pop("source_name", None)
         st.rerun()
+    # Clear the old result when the file or PDF page changes
+    source_key = (
+        (uploaded_file.name, uploaded_file.size, selected_page)
+        if uploaded_file else None
+    )
+
+    if st.session_state.get("source_key") != source_key:
+        st.session_state.pop("ocr_result", None)
+        st.session_state["source_key"] = source_key
 
 # --------------------------------------------------
 # 6. MAIN WORKSPACE

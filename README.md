@@ -19,8 +19,23 @@ Image or PDF page → PNG → OpenAI Responses API → LaTeX → preview
 2. Create `.streamlit/secrets.toml` containing `OPENAI_API_KEY = "your-key"`
 3. `streamlit run app.py`
 
+## Example
+![Example result](screenshots/example.png)
+
+## Evaluation
+20 of 20 equations matched the expected LaTeX (ignoring formatting differences), using `gpt-6.3-astra`.
+
+| Level | Description | Score |
+|---|---|---|
+| Easy | Fractions, powers, roots | 8/8 |
+| Medium | Integrals, sums, matrices | 8/8 |
+| Hard | Blurred, tilted, noisy | 4/4 |
+
+Reproduce: `python eval/evaluate.py`
+
 ## Limitations
-- Accuracy has not been measured yet
+- Tested only on single typeset equations
+- Handwriting is not formally measured; one informal test missed a term
 - Processes one PDF page at a time
 ## Deployment
 Hosted using Streamlit Community Cloud.

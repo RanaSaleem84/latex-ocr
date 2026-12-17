@@ -1,0 +1,30 @@
+file,level,latex,output,status
+01.png,easy,\frac{a}{b} + \frac{c}{d},\frac{a}{b}+\frac{c}{d},match
+02.png,easy,x^{2} + y^{2} = r^{2},x^{2}+y^{2}=r^{2},match
+03.png,easy,a_{n+1} = a_{n} + d,a_{n+1} = a_n + d,match
+04.png,easy,E = mc^{2},E = mc^{2},match
+05.png,easy,\sqrt{b^{2} - 4ac},\sqrt{b^2-4ac},match
+06.png,easy,e^{i\pi} + 1 = 0,e^{i\pi}+1=0,match
+07.png,easy,\log_{2}(xy) = \log_{2} x + \log_{2} y,\log_{2}(xy) = \log_{2} x + \log_{2} y,match
+08.png,easy,\frac{1}{1 + e^{-x}},\frac{1}{1+e^{-x}},match
+09.png,medium,"\int_{0}^{\infty} e^{-x^{2}} \, dx = \frac{\sqrt{\pi}}{2}","\int_{0}^{\infty} e^{-x^{2}}\,dx = \frac{\sqrt{\pi}}{2}",match
+10.png,medium,\sum_{k=1}^{n} k^{2} = \frac{n(n+1)(2n+1)}{6},\sum_{k=1}^{n} k^{2} = \frac{n(n+1)(2n+1)}{6},match
+11.png,medium,\lim_{x \to 0} \frac{\sin x}{x} = 1,\lim_{x\to 0}\frac{\sin x}{x}=1,match
+12.png,medium,A = \begin{pmatrix} a & b \\ c & d \end{pmatrix},"A = \begin{pmatrix}
+a & b \\
+c & d
+\end{pmatrix}",match
+13.png,medium,\det \begin{vmatrix} 1 & 2 \\ 3 & 4 \end{vmatrix} = -2,"\det\begin{vmatrix}
+1 & 2 \\
+3 & 4
+\end{vmatrix} = -2",match
+14.png,medium,f(x) = \begin{cases} x & x \geq 0 \\ -x & x < 0 \end{cases},"f(x)=\begin{cases}
+x & x\geq 0\\
+-x & x<0
+\end{cases}",match
+15.png,medium,\frac{\partial L}{\partial w} = \frac{1}{N} \sum_{i=1}^{N} (\hat{y}_{i} - y_{i}) x_{i},\frac{\partial L}{\partial w} = \frac{1}{N} \sum_{i=1}^{N} (\hat{y}_i - y_i)x_i,match
+16.png,medium,"P(A \mid B) = \frac{P(B \mid A) \, P(A)}{P(B)}","P(A \mid B) = \frac{P(B \mid A)\,P(A)}{P(B)}",match
+17.png,hard,\sigma(z)_{j} = \frac{e^{z_{j}}}{\sum_{k=1}^{K} e^{z_{k}}},\sigma(z)_j = \frac{e^{z_j}}{\sum_{k=1}^{K} e^{z_k}},match
+18.png,hard,\nabla \times \mathbf{B} = \mu_{0} \mathbf{J} + \mu_{0} \varepsilon_{0} \frac{\partial \mathbf{E}}{\partial t},\nabla \times \mathbf{B} = \mu_0 \mathbf{J} + \mu_0 \varepsilon_0 \frac{\partial \mathbf{E}}{\partial t},match
+19.png,hard,\mathcal{L} = -\sum_{i=1}^{N} \left[ y_{i} \log p_{i} + (1 - y_{i}) \log (1 - p_{i}) \right],\mathcal{L} = -\sum_{i=1}^{N} \left[y_i \log p_i + (1-y_i)\log(1-p_i)\right],match
+20.png,hard,"\mathrm{Attention}(Q, K, V) = \mathrm{softmax}\left( \frac{Q K^{T}}{\sqrt{d_{k}}} \right) V","\operatorname{Attention}(Q, K, V) = \operatorname{softmax}\left(\frac{QK^{T}}{\sqrt{d_k}}\right)V",match
